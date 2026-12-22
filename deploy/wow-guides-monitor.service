@@ -1,0 +1,7 @@
+[Unit]
+Description=wow-guides: monitor Sirus addons and publish news
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/maxdco/Documents/projects/wow-guides
+ExecStart=/usr/bin/python3 /home/maxdco/Documents/projects/wow-guides/scripts/monitor.py
