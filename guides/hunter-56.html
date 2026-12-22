@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Охотник 56 уровень: кнопки, макросы и ротация — Sirus 3.3.5a</title>
+<meta name="description" content="Полная раскладка кнопок охотника на 56 уровне для WoW 3.3.5a (Sirus): макросы, бинды, ротация, разбор ошибок.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo">Sirus 3.3.5a <span>гайды · макросы · аддоны</span></div>
+  <nav><a href="../index.html">Главная</a><a href="../news.html">Новости</a></nav>
+</div></header>
+<main class="wrap">
+<article>
+<h1>Охотник на 56 уровне: все кнопки, макросы и ротация</h1>
+<p><span class="tag">охотник</span><span class="tag">56 ур.</span><span class="tag">макросы</span><span class="tag">ротация</span></p>
+<p>Что реально доступно охотнику к 56 уровню в 3.3.5a, как разложить кнопки, какие макросы писать и почему «T → E → 2 → R → E» — плохая ротация. Все названия и уровни сверены по базе WotLK (ruRU).</p>
+
+<h2>Какие выстрелы есть на 56-м</h2>
+<table>
+<tr><th>Заклинание</th><th>Ур.</th><th>Роль</th></tr>
+<tr><td>Чародейский выстрел</td><td>6</td><td>основной мгновенный урон, КД 6 с</td></tr>
+<tr><td>Укус змеи</td><td>4</td><td>DoT на 15 с — вешать в начале боя и обновлять</td></tr>
+<tr><td>Залп</td><td>18</td><td>урон по 3 целям, КД 10 с</td></tr>
+<tr><td>Град стрел</td><td>40</td><td>зона 8 м, 6 с, 17% маны — по пакам 3+</td></tr>
+<tr><td>Верный выстрел (Steady Shot)</td><td>50</td><td>филлер, пока Чародейский на КД</td></tr>
+<tr><td>Контузящий выстрел</td><td>8</td><td>замедление 50% на 4 с, КД 12 с — не для урона</td></tr>
+<tr><td>Укус скорпида</td><td>22</td><td>−3% к попаданию цели; заменяет Укус змеи — почти никогда не нужен</td></tr>
+<tr><td>Укус гадюки</td><td>36</td><td>крадёт ману у кастера / возвращает свою (ПвП)</td></tr>
+</table>
+<div class="note">Навыки выше 56: Притвориться мёртвым — 30 (уже есть), Дух дикой природы — 46 (уже есть), Сдерживание и Усмиряющий выстрел — 60, Команда «Взять!» — 66, Змеиная ловушка — 68, Убийственный выстрел — 75. Прицельный/Дезориентирующий/Глушащий — таланты ветки «Стрельба»: у вас они только если вложены очки.</div>
+
+<h2>Раскладка кнопок</h2>
+<table>
+<tr><th>Клавиша</th><th>Действие</th></tr>
+<tr><td><code>1</code></td><td>Чародейский выстрел</td></tr>
+<tr><td><code>2</code></td><td>Укус змеи</td></tr>
+<tr><td><code>3</code></td><td>Залп</td></tr>
+<tr><td><code>4</code></td><td>Град стрел (по курсору)</td></tr>
+<tr><td><code>5</code></td><td>Дух дикой природы</td></tr>
+<tr><td><code>6</code></td><td>Аспект-переключатель: вне боя — Дух гепарда, в бою — Дух ястреба</td></tr>
+<tr><td><code>Q</code></td><td>Замораживающая ловушка (по курсору)</td></tr>
+<tr><td><code>E</code></td><td>Контузящий выстрел</td></tr>
+<tr><td><code>R</code></td><td>Укус скорпида</td></tr>
+<tr><td><code>T</code></td><td>Метка охотника + /petattack</td></tr>
+<tr><td><code>F</code></td><td>Притвориться мёртвым</td></tr>
+<tr><td><code>G</code></td><td>Отрыв</td></tr>
+<tr><td><code>Z</code></td><td>Лечение питомца</td></tr>
+<tr><td><code>X</code></td><td>Быстрая стрельба</td></tr>
+<tr><td><code>V</code></td><td>Укус мангуста + Удар ящера</td></tr>
+<tr><td><code>C</code></td><td>Верный выстрел</td></tr>
+<tr><td><code>Shift+E</code></td><td>Взрывная ловушка (по курсору)</td></tr>
+<tr><td><code>Shift+R</code></td><td>Укус гадюки</td></tr>
+<tr><td><code>Shift+T</code></td><td>Осветительная ракета (по курсору)</td></tr>
+<tr><td><code>Shift+5</code></td><td>Дух гадюки (мана)</td></tr>
+</table>
+
+<h2>Макросы</h2>
+<p>На каждый атакующий выстрел — <code>/startattack</code>, чтобы автоатака стартовала вместе со способностью. Названия в файле макросов могут быть короткими (Aimed, KS, Chimera), но <code>#showtooltip</code> показывает реальное заклинание.</p>
+<pre><code>#showtooltip Чародейский выстрел
+/startattack
+/cast Чародейский выстрел
+
+#showtooltip Град стрел
+/startattack
+/cast [@cursor] Град стрел
+
+#showtooltip Дух гадюки
+/cast Дух гадюки
+
+#showtooltip
+/cast [combat] Дух ястреба
+/cast [nocombat] Дух гепарда
+
+#showtooltip Метка охотника
+/cast Метка охотника
+/petattack</code></pre>
+<div class="note">Дух гепарда (+30% скорости) при получении удара даёт головокружение на 4 с — в бою его держать нельзя, поэтому аспект-макрос переключает его на Дух ястреба в <code>[combat]</code>.</div>
+
+<h2>Ротация</h2>
+<p>Соло, одна цель: <strong>T → 2 → 1 → 6/C → C → 1 → C…</strong></p>
+<ul>
+<li><strong>T</strong> — Метка охотника + пет в атаку;</li>
+<li><strong>2</strong> — Укус змеи (обновлять, когда слетит);</li>
+<li><strong>1</strong> — Чародейский выстрел (основной бурст, КД 6 с);</li>
+<li><strong>C / 6</strong> — Верный выстрел, пока 1 и 2 на КД;</li>
+<li>пак 3+ — <strong>3</strong> (Залп) или <strong>4</strong> (Град стрел).</li>
+</ul>
+<p><strong>Типичная ошибка:</strong> T → E → 2 → R → E. Контузящий (E) — замедление, а не урон (КД 12 с), второй E уходит впустую; Укус скорпида (R) заменяет Укус змеи (на цели может висеть только один «укус») и даёт всего −3% к попаданию. E жмите только чтобы догнать/закайтить убегающего, R — почти никогда.</p>
+</article>
+</main>
+<footer><div class="wrap">© 2026 Sirus 3.3.5a гайды · <a href="../index.html">На главную</a></div></footer>
+</body>
+</html>

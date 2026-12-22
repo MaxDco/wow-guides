@@ -1,0 +1,389 @@
+{
+ "1": {
+  "id": 1,
+  "name": "Bartender4",
+  "version": "10",
+  "category": 18,
+  "downloads": 746866,
+  "repo_updated_at": "2026-11-16 12:25:23",
+  "repository": "sirus-addons/Bartender4"
+ },
+ "3": {
+  "id": 3,
+  "name": "TipTac",
+  "version": "6",
+  "category": 21,
+  "downloads": 210613,
+  "repo_updated_at": "2026-11-17 19:02:07",
+  "repository": "sirus-addons/TipTac"
+ },
+ "4": {
+  "id": 4,
+  "name": "MoveAnything",
+  "version": "17",
+  "category": 17,
+  "downloads": 360544,
+  "repo_updated_at": "2026-11-17 18:40:52",
+  "repository": "sirus-addons/MoveAnything"
+ },
+ "8": {
+  "id": 8,
+  "name": "RaidRoll",
+  "version": "4",
+  "category": 14,
+  "downloads": 225632,
+  "repo_updated_at": "2026-12-07 13:34:04",
+  "repository": "sirus-addons/RaidRoll"
+ },
+ "9": {
+  "id": 9,
+  "name": "Recount",
+  "version": "4",
+  "category": 19,
+  "downloads": 923243,
+  "repo_updated_at": "2026-11-22 11:23:27",
+  "repository": "sirus-addons/Recount"
+ },
+ "11": {
+  "id": 11,
+  "name": "Postal",
+  "version": "4",
+  "category": 12,
+  "downloads": 233082,
+  "repo_updated_at": "2026-11-17 19:00:58",
+  "repository": "sirus-addons/Postal"
+ },
+ "13": {
+  "id": 13,
+  "name": "FishingBuddy",
+  "version": "4",
+  "category": 15,
+  "downloads": 163009,
+  "repo_updated_at": "2026-12-07 13:37:36",
+  "repository": "sirus-addons/FishingBuddy"
+ },
+ "14": {
+  "id": 14,
+  "name": "BigAuras",
+  "version": "7",
+  "category": 4,
+  "downloads": 206108,
+  "repo_updated_at": "2026-11-20 18:19:02",
+  "repository": "sirus-addons/BigAuras"
+ },
+ "15": {
+  "id": 15,
+  "name": "DiminishingReturns",
+  "version": "6",
+  "category": 5,
+  "downloads": 151657,
+  "repo_updated_at": "2026-11-16 12:26:04",
+  "repository": "sirus-addons/DiminishingReturns-Sirus"
+ },
+ "17": {
+  "id": 17,
+  "name": "GnomishVendorShrinker",
+  "version": "5",
+  "category": 17,
+  "downloads": 94665,
+  "repo_updated_at": "2026-12-07 13:41:37",
+  "repository": "sirus-addons/GnomishVendorShrinker"
+ },
+ "18": {
+  "id": 18,
+  "name": "Bagnon",
+  "version": "14",
+  "category": 9,
+  "downloads": 1156091,
+  "repo_updated_at": "2026-11-17 18:40:01",
+  "repository": "sirus-addons/Bagnon"
+ },
+ "20": {
+  "id": 20,
+  "name": "OmniCC",
+  "version": "2",
+  "category": 18,
+  "downloads": 496538,
+  "repo_updated_at": "2026-12-07 13:32:25",
+  "repository": "sirus-addons/OmniCC"
+ },
+ "21": {
+  "id": 21,
+  "name": "Clique",
+  "version": "6",
+  "category": 16,
+  "downloads": 84964,
+  "repo_updated_at": "2026-12-07 13:30:48",
+  "repository": "sirus-addons/Clique"
+ },
+ "22": {
+  "id": 22,
+  "name": "MikScrollingBattleText",
+  "version": "3",
+  "category": 19,
+  "downloads": 248733,
+  "repo_updated_at": "2026-11-17 19:10:42",
+  "repository": "sirus-addons/MikScrollingBattleText"
+ },
+ "23": {
+  "id": 23,
+  "name": "Quartz",
+  "version": "3",
+  "category": 19,
+  "downloads": 471262,
+  "repo_updated_at": "2026-11-16 12:27:51",
+  "repository": "sirus-addons/Quartz"
+ },
+ "24": {
+  "id": 24,
+  "name": "SellJunk",
+  "version": "6",
+  "category": 9,
+  "downloads": 328066,
+  "repo_updated_at": "2026-12-07 13:48:03",
+  "repository": "sirus-addons/SellJunk"
+ },
+ "25": {
+  "id": 25,
+  "name": "Omen",
+  "version": "5",
+  "category": 14,
+  "downloads": 337266,
+  "repo_updated_at": "2026-11-17 18:48:18",
+  "repository": "sirus-addons/Omen"
+ },
+ "26": {
+  "id": 26,
+  "name": "RecountHealAndGuessedAbsorbs",
+  "version": "3",
+  "category": 19,
+  "downloads": 91974,
+  "repo_updated_at": "2026-11-22 11:23:02",
+  "repository": "sirus-addons/RecountHealAndGuessedAbsorbs"
+ },
+ "27": {
+  "id": 27,
+  "name": "RecountGuessedAbsorbs",
+  "version": "3",
+  "category": 19,
+  "downloads": 82713,
+  "repo_updated_at": "2026-11-16 12:28:09",
+  "repository": "sirus-addons/RecountGuessedAbsorbs"
+ },
+ "28": {
+  "id": 28,
+  "name": "Auctionator",
+  "version": "11",
+  "category": 2,
+  "downloads": 702155,
+  "repo_updated_at": "2026-11-17 18:43:05",
+  "repository": "sirus-addons/Auctionator"
+ },
+ "29": {
+  "id": 29,
+  "name": "Capping",
+  "version": "2",
+  "category": 4,
+  "downloads": 59403,
+  "repo_updated_at": "2026-11-16 12:25:36",
+  "repository": "sirus-addons/Capping"
+ },
+ "30": {
+  "id": 30,
+  "name": "BadBoy_CCleaner",
+  "version": "2",
+  "category": 1,
+  "downloads": 42649,
+  "repo_updated_at": "2026-11-17 19:09:03",
+  "repository": "sirus-addons/BadBoy_CCleaner"
+ },
+ "31": {
+  "id": 31,
+  "name": "BadBoy",
+  "version": "2",
+  "category": 1,
+  "downloads": 49121,
+  "repo_updated_at": "2026-11-17 19:07:54",
+  "repository": "sirus-addons/BadBoy"
+ },
+ "32": {
+  "id": 32,
+  "name": "sArena",
+  "version": "6",
+  "category": 4,
+  "downloads": 87679,
+  "repo_updated_at": "2026-12-07 13:35:17",
+  "repository": "sirus-addons/sArena"
+ },
+ "33": {
+  "id": 33,
+  "name": "ATT",
+  "version": "6",
+  "category": 5,
+  "downloads": 146766,
+  "repo_updated_at": "2026-11-17 18:44:28",
+  "repository": "sirus-addons/ATT"
+ },
+ "34": {
+  "id": 34,
+  "name": "HealBot",
+  "version": "7",
+  "category": 16,
+  "downloads": 383288,
+  "repo_updated_at": "2026-12-07 13:44:23",
+  "repository": "sirus-addons/HealBot"
+ },
+ "35": {
+  "id": 35,
+  "name": "BankStack",
+  "version": "3",
+  "category": 9,
+  "downloads": 155903,
+  "repo_updated_at": "2026-11-17 18:47:37",
+  "repository": "sirus-addons/BankStack"
+ },
+ "36": {
+  "id": 36,
+  "name": "ChatBar",
+  "version": "3",
+  "category": 1,
+  "downloads": 248912,
+  "repo_updated_at": "2026-11-17 18:10:14",
+  "repository": "sirus-addons/ChatBar"
+ },
+ "39": {
+  "id": 39,
+  "name": "CustomEnhancedRaidFrames",
+  "version": "9",
+  "category": 16,
+  "downloads": 84926,
+  "repo_updated_at": "2026-11-29 16:59:38",
+  "repository": "sirus-addons/CustomEnhancedRaidFrames"
+ },
+ "40": {
+  "id": 40,
+  "name": "Mapster",
+  "version": "5",
+  "category": 11,
+  "downloads": 148650,
+  "repo_updated_at": "2026-11-16 12:27:09",
+  "repository": "sirus-addons/Mapster"
+ },
+ "41": {
+  "id": 41,
+  "name": "SexyMap",
+  "version": "2",
+  "category": 11,
+  "downloads": 84019,
+  "repo_updated_at": "2026-11-17 18:51:08",
+  "repository": "sirus-addons/SexyMap"
+ },
+ "42": {
+  "id": 42,
+  "name": "TomTom",
+  "version": "3",
+  "category": 11,
+  "downloads": 67314,
+  "repo_updated_at": "2026-11-17 19:07:24",
+  "repository": "sirus-addons/TomTom"
+ },
+ "43": {
+  "id": 43,
+  "name": "SliceCommander",
+  "version": "1",
+  "category": 20,
+  "downloads": 21422,
+  "repo_updated_at": "2026-11-16 12:28:36",
+  "repository": "sirus-addons/SliceCommander"
+ },
+ "44": {
+  "id": 44,
+  "name": "Chatter",
+  "version": "2",
+  "category": 1,
+  "downloads": 18735,
+  "repo_updated_at": "2026-11-17 18:52:50",
+  "repository": "sirus-addons/Chatter"
+ },
+ "45": {
+  "id": 45,
+  "name": "Gatherer",
+  "version": "2",
+  "category": 15,
+  "downloads": 27041,
+  "repo_updated_at": "2026-12-07 13:38:27",
+  "repository": "sirus-addons/Gatherer"
+ },
+ "46": {
+  "id": 46,
+  "name": "Overachiever",
+  "version": "2",
+  "category": 17,
+  "downloads": 3952,
+  "repo_updated_at": "2026-12-07 13:35:57",
+  "repository": "sirus-addons/Overachiever"
+ },
+ "47": {
+  "id": 47,
+  "name": "EPGP",
+  "version": "2",
+  "category": 14,
+  "downloads": 7332,
+  "repo_updated_at": "2026-12-07 13:42:23",
+  "repository": "sirus-addons/EPGP"
+ },
+ "49": {
+  "id": 49,
+  "name": "XPerl",
+  "version": "3",
+  "category": 16,
+  "downloads": 11075,
+  "repo_updated_at": "2026-12-07 13:39:20",
+  "repository": "sirus-addons/XPerl"
+ },
+ "50": {
+  "id": 50,
+  "name": "Altoholic",
+  "version": "2",
+  "category": 9,
+  "downloads": 2194,
+  "repo_updated_at": "2026-12-07 13:36:52",
+  "repository": "sirus-addons/Altoholic"
+ },
+ "51": {
+  "id": 51,
+  "name": "ClassicUI",
+  "version": "1",
+  "category": 18,
+  "downloads": 811,
+  "repo_updated_at": "2026-12-07 13:15:11",
+  "repository": "sirus-addons/ClassicUI"
+ },
+ "52": {
+  "id": 52,
+  "name": "InFlight",
+  "version": "1",
+  "category": 11,
+  "downloads": 805,
+  "repo_updated_at": "2026-12-07 13:15:11",
+  "repository": "sirus-addons/InFlight"
+ },
+ "53": {
+  "id": 53,
+  "name": "MinimapIconFix",
+  "version": "1",
+  "category": 11,
+  "downloads": 855,
+  "repo_updated_at": "2026-12-07 13:15:12",
+  "repository": "sirus-addons/MinimapIconFix"
+ },
+ "54": {
+  "id": 54,
+  "name": "RaiderIO",
+  "version": "1",
+  "category": 14,
+  "downloads": 693,
+  "repo_updated_at": "2026-12-07 13:15:12",
+  "repository": "sirus-addons/RaiderIO"
+ }
+}
