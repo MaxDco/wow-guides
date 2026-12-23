@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxdco.github.io/wow-guides/sitemap.xml
