@@ -1,4 +1,4 @@
--- LionTiger Trackers: компактные КД, дебаффы и баффы охотника (56 ур., 3.3.5a)
+-- LionTiger Trackers: компактные КД, дебаффы и баффы охотника (3.3.5a)
 -- Только чтение состояния игры: ничего не кастует и не трогает защищённые функции.
 
 local ADDON = "LionTigerTrackers"
@@ -12,6 +12,9 @@ local COOLDOWNS = {
     { label = "Быстр", names = { "Быстрая стрельба", "Rapid Fire" } },
     { label = "Отрыв", names = { "Отрыв", "Disengage" } },
     { label = "Фейк",  names = { "Притвориться мертвым", "Feign Death" } },
+    { label = "Гнев",  names = { "Звериный гнев", "Bestial Wrath" } },
+    { label = "Устр",  names = { "Устрашение", "Intimidation" } },
+    { label = "Сдерж", names = { "Сдерживание", "Deterrence" } },
 }
 
 local DEBUFFS = {
