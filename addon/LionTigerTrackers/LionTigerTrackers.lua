@@ -1,4 +1,4 @@
--- LionTiger Trackers: компактные КД и дебаффы охотника (56 ур., 3.3.5a)
+-- LionTiger Trackers: компактные КД, дебаффы и баффы охотника (56 ур., 3.3.5a)
 -- Только чтение состояния игры: ничего не кастует и не трогает защищённые функции.
 
 local ADDON = "LionTigerTrackers"
@@ -21,6 +21,10 @@ local DEBUFFS = {
     { label = "Скорп", names = { "Укус скорпида", "Scorpid Sting" } },
 }
 
+local BUFFS = {
+    { label = "Улучш", names = { "Улучшенный верный выстрел", "Improved Steady Shot" } },
+}
+
 local ICON_SIZE, SPACING, GROUP_GAP = 32, 4, 10
 local unresolved = {}
 
@@ -35,7 +39,7 @@ local function ResolveSpell(entry)
     return false
 end
 
-local function MakeIcon(parent, x, entry, isDebuff)
+local function MakeIcon(parent, x, entry, kind)
     local b = CreateFrame("Frame", nil, parent)
     b:SetWidth(ICON_SIZE)
     b:SetHeight(ICON_SIZE)
@@ -54,7 +58,7 @@ local function MakeIcon(parent, x, entry, isDebuff)
     b.label:SetTextColor(0.85, 0.85, 0.85)
     b.label:SetText(entry.label)
 
-    if not isDebuff then
+    if kind == "cd" then
         b.dim = b:CreateTexture(nil, "OVERLAY")
         b.dim:SetAllPoints()
         b.dim:SetTexture(0, 0, 0, 0.55)
@@ -62,13 +66,13 @@ local function MakeIcon(parent, x, entry, isDebuff)
     end
 
     b.entry = entry
-    b.isDebuff = isDebuff
+    b.kind = kind
     return b
 end
 
 local function CreateTracker()
-    local total = #COOLDOWNS + #DEBUFFS
-    local width = total * (ICON_SIZE + SPACING) + GROUP_GAP
+    local total = #COOLDOWNS + #DEBUFFS + #BUFFS
+    local width = total * (ICON_SIZE + SPACING) + 2 * GROUP_GAP
 
     local f = CreateFrame("Frame", "LionTigerTrackersFrame", UIParent)
     f:SetWidth(width)
@@ -85,12 +89,17 @@ local function CreateTracker()
 
     local x = 0
     for _, entry in ipairs(COOLDOWNS) do
-        f.icons[#f.icons + 1] = MakeIcon(f, x, entry, false)
+        f.icons[#f.icons + 1] = MakeIcon(f, x, entry, "cd")
         x = x + ICON_SIZE + SPACING
     end
     x = x + GROUP_GAP
     for _, entry in ipairs(DEBUFFS) do
-        f.icons[#f.icons + 1] = MakeIcon(f, x, entry, true)
+        f.icons[#f.icons + 1] = MakeIcon(f, x, entry, "debuff")
+        x = x + ICON_SIZE + SPACING
+    end
+    x = x + GROUP_GAP
+    for _, entry in ipairs(BUFFS) do
+        f.icons[#f.icons + 1] = MakeIcon(f, x, entry, "buff")
         x = x + ICON_SIZE + SPACING
     end
 
@@ -102,8 +111,13 @@ local function CreateTracker()
         for _, b in ipairs(self.icons) do
             local e = b.entry
             if e.name then
-                if b.isDebuff then
-                    local name, _, icon, _, _, _, expiration = UnitDebuff("target", e.name)
+                if b.kind == "debuff" or b.kind == "buff" then
+                    local name, _, icon, _, _, _, expiration
+                    if b.kind == "debuff" then
+                        name, _, icon, _, _, _, expiration = UnitDebuff("target", e.name)
+                    else
+                        name, _, icon, _, _, _, expiration = UnitBuff("player", e.name)
+                    end
                     if name then
                         b.icon:SetTexture(icon or e.icon)
                         b.icon:SetAlpha(1)
@@ -150,6 +164,9 @@ loader:SetScript("OnEvent", function()
     end
     for _, e in ipairs(DEBUFFS) do
         if not ResolveSpell(e) then table.insert(unresolved, "дебафф: " .. e.label) end
+    end
+    for _, e in ipairs(BUFFS) do
+        if not ResolveSpell(e) then table.insert(unresolved, "бафф: " .. e.label) end
     end
 
     frame = CreateTracker()

@@ -1,8 +1,8 @@
 ## Interface: 30300
 ## Title: LionTiger Trackers
-## Notes: Компактные трекеры охотника (56 ур.): КД контроля и дебаффы на цели
+## Notes: Компактные трекеры охотника (56 ур.): КД контроля, дебаффы цели и баффы игрока
 ## Author: Hermes
-## Version: 1.1
+## Version: 1.2
 ## SavedVariables: LionTigerTrackersDB
 
 LionTigerTrackers.lua
