@@ -15,6 +15,11 @@ local COOLDOWNS = {
     { label = "Гнев",  names = { "Звериный гнев", "Bestial Wrath" } },
     { label = "Устр",  names = { "Устрашение", "Intimidation" } },
     { label = "Сдерж", names = { "Сдерживание", "Deterrence" } },
+    -- ММ-таланты
+    { label = "Готовн", names = { "Готовность", "Readiness" } },
+    { label = "Глуш",  names = { "Глушащий выстрел", "Silencing Shot" } },
+    { label = "Прицел", names = { "Прицельный выстрел", "Aimed Shot" } },
+    { label = "Химера", names = { "Выстрел химеры", "Chimera Shot" } },
 }
 
 local DEBUFFS = {
@@ -74,7 +79,13 @@ local function MakeIcon(parent, x, entry, kind)
 end
 
 local function CreateTracker()
-    local total = #COOLDOWNS + #DEBUFFS + #BUFFS
+    -- показываем только выученные способности (у ММ нет талантов БМ и наоборот)
+    local cds, debuffs, buffs = {}, {}, {}
+    for _, e in ipairs(COOLDOWNS) do if e.name then cds[#cds + 1] = e end end
+    for _, e in ipairs(DEBUFFS) do if e.name then debuffs[#debuffs + 1] = e end end
+    for _, e in ipairs(BUFFS) do if e.name then buffs[#buffs + 1] = e end end
+
+    local total = #cds + #debuffs + #buffs
     local width = total * (ICON_SIZE + SPACING) + 2 * GROUP_GAP
 
     local f = CreateFrame("Frame", "LionTigerTrackersFrame", UIParent)
@@ -91,17 +102,17 @@ local function CreateTracker()
     bg:SetTexture(0, 0, 0, 0.25)
 
     local x = 0
-    for _, entry in ipairs(COOLDOWNS) do
+    for _, entry in ipairs(cds) do
         f.icons[#f.icons + 1] = MakeIcon(f, x, entry, "cd")
         x = x + ICON_SIZE + SPACING
     end
     x = x + GROUP_GAP
-    for _, entry in ipairs(DEBUFFS) do
+    for _, entry in ipairs(debuffs) do
         f.icons[#f.icons + 1] = MakeIcon(f, x, entry, "debuff")
         x = x + ICON_SIZE + SPACING
     end
     x = x + GROUP_GAP
-    for _, entry in ipairs(BUFFS) do
+    for _, entry in ipairs(buffs) do
         f.icons[#f.icons + 1] = MakeIcon(f, x, entry, "buff")
         x = x + ICON_SIZE + SPACING
     end
