@@ -23,6 +23,13 @@
   figure { margin: 10pt 0 12pt 0; page-break-inside: avoid; }
   figure img { width: 100%; border: 1px solid #c9bda8; }
   figcaption { font-size: 8.5pt; color: #666; margin-top: 3pt; }
+  .ico { width: 22px; height: 22px; vertical-align: middle; border-radius: 4px; margin: 0 5px 0 0; border: 1px solid #c9bda8; }
+  .key { display: inline-block; padding: 1px 6px; margin: 0 4px 0 0; border-radius: 4px; background: #2b2b2b; color: #f5e9c8; font: 600 8.5pt "DejaVu Sans Mono", monospace; white-space: nowrap; box-shadow: 0 1px 0 #999; vertical-align: middle; }
+  .flow { line-height: 2.3; font-size: 9.5pt; display: block; margin: 4pt 0; }
+  .flow .ico { width: 26px; height: 26px; }
+  .flow .arrow { color: #b08d57; font-weight: 700; margin: 0 2px; }
+  .keys td:first-child { white-space: nowrap; }
+  .keys .ico { margin-right: 0; }
 </style>
 </head>
 <body>
@@ -33,6 +40,68 @@
 Персонаж в клиенте: <b>Liontiger</b>, реалм «Neverest x3 — 3.3.5a+»</div>
 
 <div class="note"><b>Как читать.</b> Всё ниже — из видео: цифры, приоритеты и порядок применения способностей. Раздел «Как начать» и чек-лист в конце — мои дополнения, они помечены. Гайд гибридный: подходит и для Sirus (с созвездиями), и для чистого 3.3.5a.</div>
+
+<h2>0. Шпаргалка: что где нажимать</h2>
+<p>Твоя текущая раскладка в клиенте (3.3.5a, ветка «Стрельба»). Слева клавиша, рядом иконка, название и когда жать. Смотри на иконку в игре — она совпадает с этой.</p>
+
+<div class="note"><b>Ротация в картинках.</b><br>
+Если враг <b>не может снять</b> «Укус змеи»:
+<span class="flow"><span class="key">T</span><img class="ico" src="img/spells/mark.jpg" alt=""><span class="arrow">→</span> <span class="key">2</span><img class="ico" src="img/spells/serpent.jpg" alt=""><span class="arrow">→</span> <span class="key">Shift+1</span><img class="ico" src="img/spells/aimed.jpg" alt=""><span class="arrow">→</span> <span class="key">Shift+2</span><img class="ico" src="img/spells/chimera.jpg" alt=""><span class="arrow">→</span> <span class="key">1</span><img class="ico" src="img/spells/arcane.jpg" alt=""><span class="arrow">→</span> <span class="key">Shift+S</span><img class="ico" src="img/spells/silence.jpg" alt=""></span>
+Если враг <b>снимает</b> «Укус змеи»:
+<span class="flow"><span class="key">Shift+1</span><img class="ico" src="img/spells/aimed.jpg" alt=""><span class="arrow">→</span> <span class="key">2</span><img class="ico" src="img/spells/serpent.jpg" alt=""><span class="arrow">→</span> <span class="key">Shift+S</span><img class="ico" src="img/spells/silence.jpg" alt=""><span class="arrow">→</span> <span class="key">Shift+2</span><img class="ico" src="img/spells/chimera.jpg" alt=""><span class="arrow">→</span> <span class="key">1</span><img class="ico" src="img/spells/arcane.jpg" alt=""></span>
+Филлер между ними — <span class="key">C</span><img class="ico" src="img/spells/steady.jpg" alt=""> Верный выстрел. По КД — <span class="key">X</span><img class="ico" src="img/spells/rapidfire.jpg" alt=""> и <span class="key">Shift+X</span><img class="ico" src="img/spells/readiness.jpg" alt=""> перед бурстом.</div>
+
+<h3>Урон</h3>
+<table class="keys">
+<tr><th>Клавиша</th><th>Иконка</th><th>Способность</th><th>Когда жать</th></tr>
+<tr><td><span class="key">1</span></td><td><img class="ico" src="img/spells/arcane.jpg" alt=""></td><td>Чародейский выстрел</td><td>Основной урон, КД 6 с</td></tr>
+<tr><td><span class="key">2</span></td><td><img class="ico" src="img/spells/serpent.jpg" alt=""></td><td>Укус змеи</td><td>DoT на 15 с — вешать первым (если враг не снимает)</td></tr>
+<tr><td><span class="key">C</span></td><td><img class="ico" src="img/spells/steady.jpg" alt=""></td><td>Верный выстрел</td><td>Филлер, пока 1 / 2 / Shift+1 на КД</td></tr>
+<tr><td><span class="key">Shift+1</span></td><td><img class="ico" src="img/spells/aimed.jpg" alt=""></td><td>Прицельный выстрел</td><td>Мортал (−50% к лечению), талант с 20-го ур.</td></tr>
+<tr><td><span class="key">Shift+2</span></td><td><img class="ico" src="img/spells/chimera.jpg" alt=""></td><td>Выстрел химеры</td><td>Бурст; 51-е очко в «Стрельбе»</td></tr>
+<tr><td><span class="key">3</span></td><td><img class="ico" src="img/spells/multi.jpg" alt=""></td><td>Залп</td><td>3+ цели</td></tr>
+<tr><td><span class="key">4</span></td><td><img class="ico" src="img/spells/volley.jpg" alt=""></td><td>Град стрел</td><td>AoE по области (по курсору)</td></tr>
+<tr><td><span class="key">V</span></td><td><img class="ico" src="img/spells/mangoose.jpg" alt=""><img class="ico" src="img/spells/raptor.jpg" alt=""></td><td>Укус мангуста + Удар ящера</td><td>Ближний бой, когда в упор</td></tr>
+<tr><td><span class="key">X</span></td><td><img class="ico" src="img/spells/rapidfire.jpg" alt=""></td><td>Быстрая стрельба</td><td>Бурст: +40% скорости атаки</td></tr>
+<tr><td><span class="key">Shift+X</span></td><td><img class="ico" src="img/spells/readiness.jpg" alt=""></td><td>Готовность</td><td>Сброс КД (Быстрая стрельба, Химера, ловушки)</td></tr>
+<tr><td><span class="key">Shift+S</span></td><td><img class="ico" src="img/spells/silence.jpg" alt=""></td><td>Глушащий выстрел</td><td>Сайленс, вне ГКД — можно вместе с другим выстрелом</td></tr>
+<tr><td><span class="key">T</span></td><td><img class="ico" src="img/spells/mark.jpg" alt=""></td><td>Метка охотника + пет в атаку</td><td>С этого начинаешь бой</td></tr>
+</table>
+
+<h3>Контроль и утилита</h3>
+<table class="keys">
+<tr><th>Клавиша</th><th>Иконка</th><th>Способность</th><th>Когда жать</th></tr>
+<tr><td><span class="key">E</span></td><td><img class="ico" src="img/spells/concuss.jpg" alt=""></td><td>Контузящий выстрел</td><td>Замедление 50% на 4 с</td></tr>
+<tr><td><span class="key">Q</span></td><td><img class="ico" src="img/spells/freeze.jpg" alt=""></td><td>Замораживающая ловушка</td><td>По курсору, контроль на 10 с</td></tr>
+<tr><td><span class="key">Shift+E</span></td><td><img class="ico" src="img/spells/exptrap.jpg" alt=""></td><td>Взрывная ловушка</td><td>По курсору, AoE-урон</td></tr>
+<tr><td><span class="key">R</span></td><td><img class="ico" src="img/spells/scorp.jpg" alt=""></td><td>Укус скорпида</td><td>−сила; для химеры / дизарма по вару</td></tr>
+<tr><td><span class="key">Shift+R</span></td><td><img class="ico" src="img/spells/viper.jpg" alt=""></td><td>Укус гадюки</td><td>Против хилов — крадёт ману</td></tr>
+<tr><td><span class="key">Shift+T</span></td><td><img class="ico" src="img/spells/flare.jpg" alt=""></td><td>Осветительная ракета</td><td>Подсветка: роги, инвиз</td></tr>
+<tr><td><span class="key">F</span></td><td><img class="ico" src="img/spells/feign.jpg" alt=""></td><td>Притвориться мёртвым</td><td>Сброс агро / сбить каст</td></tr>
+<tr><td><span class="key">G</span></td><td><img class="ico" src="img/spells/disengage.jpg" alt=""></td><td>Отрыв</td><td>Прыжок назад/вперёд (в прыжке — дальше)</td></tr>
+<tr><td><span class="key">Shift+F</span></td><td><img class="ico" src="img/spells/deter.jpg" alt=""></td><td>Сдерживание</td><td>5 с «неуязвимости» (не дамажишь — отмени макросом)</td></tr>
+<tr><td><span class="key">Z</span></td><td><img class="ico" src="img/spells/mendpet.jpg" alt=""></td><td>Лечение питомца</td><td>Хил пету</td></tr>
+</table>
+
+<h3>Аспекты</h3>
+<table class="keys">
+<tr><th>Клавиша</th><th>Иконка</th><th>Способность</th><th>Когда жать</th></tr>
+<tr><td><span class="key">5</span></td><td><img class="ico" src="img/spells/aspectwild.jpg" alt=""></td><td>Дух дикой природы</td><td>Резисты</td></tr>
+<tr><td><span class="key">6</span></td><td><img class="ico" src="img/spells/hawk.jpg" alt=""><img class="ico" src="img/spells/cheetah.jpg" alt=""></td><td>Дух ястреба (в бою) / Дух гепарда (вне боя)</td><td>Макрос переключает сам</td></tr>
+<tr><td><span class="key">Shift+5</span></td><td><img class="ico" src="img/spells/aspviper.jpg" alt=""></td><td>Дух гадюки</td><td>Реген маны</td></tr>
+</table>
+
+<h3>Без клавиши (на 80-м пригодятся)</h3>
+<table class="keys">
+<tr><th>Иконка</th><th>Способность</th><th>Зачем</th></tr>
+<tr><td><img class="ico" src="img/spells/scatter.jpg" alt=""></td><td>Дезориентирующий выстрел (скаттер)</td><td>Контроль на 3 с (в связке с трапой)</td></tr>
+<tr><td><img class="ico" src="img/spells/tranq.jpg" alt=""></td><td>Усмиряющий выстрел</td><td>Снять исступление вара, истерию ДК, щиты, красную сакру</td></tr>
+<tr><td><img class="ico" src="img/spells/killshot.jpg" alt=""></td><td>Убийственный выстрел</td><td>Добив, когда у цели <20% ХП</td></tr>
+<tr><td><img class="ico" src="img/spells/wingclip.jpg" alt=""></td><td>Подрезать крылья</td><td>−50% скорости на 10 с в ближнем бою</td></tr>
+<tr><td><img class="ico" src="img/spells/masterscall.jpg" alt=""></td><td>Приказ хозяина</td><td>Снять магию с пета/себя (свобода действий)</td></tr>
+<tr><td><img class="ico" src="img/spells/roar.jpg" alt=""></td><td>Рёв самопожертвования</td><td>Пет-саппорт (краб): нет критов по тебе</td></tr>
+<tr><td><img class="ico" src="img/spells/killcommand.jpg" alt=""></td><td>Команда «Взять!»</td><td>Усиливает особые способности пета на 60%</td></tr>
+</table>
 
 <h2>1. Кому и зачем</h2>
 <p>ММ Хант — «стрелок»: урон с дистанции, контроль через скаттер и трапы, мобильность, сильный питомец‑саппорт. Слабое место — выживаемость и зависимость от дистанции, поэтому половина гайда — про то, как не дать себя догнать.</p>
@@ -181,32 +250,32 @@
 <p>Ротация не фиксированная: сначала смотришь, <b>что враг умеет снимать</b>.</p>
 <h3>Враг не может снять «Укус змеи»</h3>
 <ol>
-<li>Укус змеи</li>
-<li>Прицельный выстрел (Мортал)</li>
-<li>Химера (получает второй выстрел от укуса змеи)</li>
-<li>Чародейский выстрел</li>
-<li>Усмиряющий выстрел — снимает исступление вара, истерию ДК, щиты, красную сакру</li>
-<li>Глушащий выстрел (сало) — вне ГКД, можно вместе с другим выстрелом</li>
+<li><img class="ico" src="img/spells/serpent.jpg" alt=""><b>Укус змеи</b> <span class="key">2</span></li>
+<li><img class="ico" src="img/spells/aimed.jpg" alt=""><b>Прицельный выстрел</b> (Мортал) <span class="key">Shift+1</span></li>
+<li><img class="ico" src="img/spells/chimera.jpg" alt=""><b>Химера</b> (получает второй выстрел от укуса змеи) <span class="key">Shift+2</span></li>
+<li><img class="ico" src="img/spells/arcane.jpg" alt=""><b>Чародейский выстрел</b> <span class="key">1</span></li>
+<li><img class="ico" src="img/spells/tranq.jpg" alt=""><b>Усмиряющий выстрел</b> — снимает исступление вара, истерию ДК, щиты, красную сакру</li>
+<li><img class="ico" src="img/spells/silence.jpg" alt=""><b>Глушащий выстрел</b> (сало) — вне ГКД, можно вместе с другим выстрелом <span class="key">Shift+S</span></li>
 </ol>
 <h3>Враг может снять «Укус змеи»</h3>
 <ol>
-<li>Мортал</li>
-<li>Укус змеи сразу за Морталом</li>
-<li>Сало (чтобы не снял)</li>
-<li>Химера, чародейский, усмиряющий</li>
+<li><img class="ico" src="img/spells/aimed.jpg" alt=""><b>Мортал</b> <span class="key">Shift+1</span></li>
+<li><img class="ico" src="img/spells/serpent.jpg" alt=""><b>Укус змеи</b> сразу за Морталом <span class="key">2</span></li>
+<li><img class="ico" src="img/spells/silence.jpg" alt=""><b>Сало</b> (чтобы не снял) <span class="key">Shift+S</span></li>
+<li><img class="ico" src="img/spells/chimera.jpg" alt=""><b>Химера</b> <span class="key">Shift+2</span>, <img class="ico" src="img/spells/arcane.jpg" alt=""><b>чародейский</b> <span class="key">1</span>, <img class="ico" src="img/spells/tranq.jpg" alt=""><b>усмиряющий</b></li>
 </ol>
 <div class="note"><b>Метка охотника</b>: если враг не может её снять — вешаешь в начале боя (+500 к силе атаки по цели). Если может (паладины, присты, локи с собакой) — вешаешь в момент, когда враг уже «нагружен» уроном и думает о выживании.</div>
 
 <h2>10. Фишки, которые новички не используют</h2>
 <ul>
-<li><b>Отрыв только в прыжке</b> — +1,5 м дистанции. Стоя на месте отпрыгиваешь ближе.</li>
+<li><img class="ico" src="img/spells/disengage.jpg" alt=""><b>Отрыв только в прыжке</b> — +1,5 м дистанции. Стоя на месте отпрыгиваешь ближе.</li>
 <li><b>Отрыв вперёд</b> — можно сократить дистанцию и занять позицию.</li>
-<li><b>Притвориться мёртвым</b> — сбивает каст магу/локу. Связка: фейк → сало → каст сбит → сакра → стан пета → «Готовность» (обнуляет КД) и по кругу.</li>
-<li><b>Ближний бой</b> — под рутом/новой бей «Укус мангуста» + «Удар ящера» (макрос «даблшот»), это +урон, когда все выстрелы на КД.</li>
-<li><b>Дух гепарда</b> — +30% скорости; урон во время него даёт контузию, которую не снимает даже Свобода. Включай, когда по тебе не бьют.</li>
-<li><b>Укус гадюки</b> — крадёт ману у хила и возвращает тебе 300% украденного.</li>
-<li><b>Укус скорпиона + химера</b> — дизарм (по вару — чтобы не крутил вертушку).</li>
-<li><b>Подрезать крылья</b> — −50% скорости на 10 с, в ближнем бою. Связка с отрывом против ДК.</li>
+<li><img class="ico" src="img/spells/feign.jpg" alt=""><b>Притвориться мёртвым</b> — сбивает каст магу/локу. Связка: фейк → сало → каст сбит → сакра → стан пета → «Готовность» (обнуляет КД) и по кругу.</li>
+<li><img class="ico" src="img/spells/mangoose.jpg" alt=""><b>Ближний бой</b> — под рутом/новой бей «Укус мангуста» + «Удар ящера» (макрос «даблшот»), это +урон, когда все выстрелы на КД.</li>
+<li><img class="ico" src="img/spells/cheetah.jpg" alt=""><b>Дух гепарда</b> — +30% скорости; урон во время него даёт контузию, которую не снимает даже Свобода. Включай, когда по тебе не бьют.</li>
+<li><img class="ico" src="img/spells/viper.jpg" alt=""><b>Укус гадюки</b> — крадёт ману у хила и возвращает тебе 300% украденного.</li>
+<li><img class="ico" src="img/spells/scorp.jpg" alt=""><b>Укус скорпиона + химера</b> — дизарм (по вару — чтобы не крутил вертушку).</li>
+<li><img class="ico" src="img/spells/wingclip.jpg" alt=""><b>Подрезать крылья</b> — −50% скорости на 10 с, в ближнем бою. Связка с отрывом против ДК.</li>
 </ul>
 
 <h2>11. Контроль и как его ломают</h2>
